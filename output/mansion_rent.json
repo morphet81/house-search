@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-28T14:08:54.249Z",
+  "scrapedAt": "2026-11-28T22:47:31.174Z",
   "source": "homes.co.jp",
   "type": "mansion_rent",
   "deal": "rent",
@@ -122,11 +122,9 @@
   },
   "count": 16,
   "delta": {
-    "addedCount": 1,
+    "addedCount": 0,
     "removedCount": 0,
-    "addedIds": [
-      "023ece751047039471d9558e6a348ec739004bf1"
-    ],
+    "addedIds": [],
     "removedIds": []
   },
   "dedupe": {
@@ -310,8 +308,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-23",
-      "publishedText": "情報公開日\n\n2026/10/23",
-      "isNew": true
+      "publishedText": "情報公開日\n\n2026/10/23"
     },
     {
       "id": "28255fc40a67577ea6bb7b45ed4d7a72fc083c53",
@@ -356,7 +353,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/10/24",
+        "publishedText": "情報公開日\n\n2026/11/26",
         "lat": 35.786403244124,
         "lon": 139.7001326152,
         "address": "東京都北区浮間３丁目12-5",
@@ -381,8 +378,8 @@
       "yearBuilt": 1999,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-10-24",
-      "publishedText": "情報公開日\n\n2026/10/24"
+      "publishedAt": "2026-11-26",
+      "publishedText": "情報公開日\n\n2026/11/26"
     },
     {
       "id": "c28aebb5e4a002618a7fce3d7bdbe4b75f4206db",
@@ -1079,7 +1076,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/06/11",
+        "publishedText": "情報公開日\n\n2026/06/07",
         "lat": 35.63580533495,
         "lon": 139.68398920204,
         "address": "東京都世田谷区下馬5丁目27-15",
@@ -1104,8 +1101,8 @@
       "yearBuilt": 2002,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-06-11",
-      "publishedText": "情報公開日\n\n2026/06/11",
+      "publishedAt": "2026-06-07",
+      "publishedText": "情報公開日\n\n2026/06/07",
       "dedupedFrom": [
         "cf143d3aa99c4fd61b473b9bd007523e0d4a091b"
       ]
@@ -1152,7 +1149,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/02",
+        "publishedText": "情報公開日\n\n2026/11/19",
         "lat": 35.635875904284,
         "lon": 139.65353317608,
         "address": "東京都世田谷区弦巻2丁目10-9",
@@ -1177,8 +1174,8 @@
       "yearBuilt": 2002,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-02",
-      "publishedText": "情報公開日\n\n2026/11/02",
+      "publishedAt": "2026-11-19",
+      "publishedText": "情報公開日\n\n2026/11/19",
       "dedupedFrom": [
         "ff272115bcfe99ef931fa80e164e55899fb1d79e"
       ]
