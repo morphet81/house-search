@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-28T22:47:31.174Z",
+  "scrapedAt": "2026-11-29T14:11:58.063Z",
   "source": "homes.co.jp",
   "type": "mansion_rent",
   "deal": "rent",
@@ -122,10 +122,14 @@
   },
   "count": 16,
   "delta": {
-    "addedCount": 0,
-    "removedCount": 0,
-    "addedIds": [],
-    "removedIds": []
+    "addedCount": 1,
+    "removedCount": 1,
+    "addedIds": [
+      "a1147773c8b17714748beb337e01478dee33a8c0"
+    ],
+    "removedIds": [
+      "c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2"
+    ]
   },
   "dedupe": {
     "before": 29,
@@ -166,6 +170,14 @@
         "keptRichness": 27
       },
       {
+        "id": "1e7ac42c55f724a97d6eb92498cb7928ddb5af15",
+        "url": "https://www.homes.co.jp/chintai/room/1e7ac42c55f724a97d6eb92498cb7928ddb5af15/",
+        "keptId": "d872bcb981b75f733234051054b797ebaca1a317",
+        "reason": "same_property_less_detail",
+        "richness": 20,
+        "keptRichness": 27
+      },
+      {
         "id": "f272529fc2463b5affd6ac7c5b7ec52d57fe7573",
         "url": "https://www.homes.co.jp/chintai/room/f272529fc2463b5affd6ac7c5b7ec52d57fe7573/",
         "keptId": "bad7ae10fdb632d62b7b71f83020168c7e44244c",
@@ -182,9 +194,9 @@
         "keptRichness": 28
       },
       {
-        "id": "cf143d3aa99c4fd61b473b9bd007523e0d4a091b",
-        "url": "https://www.homes.co.jp/chintai/room/cf143d3aa99c4fd61b473b9bd007523e0d4a091b/",
-        "keptId": "c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2",
+        "id": "c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2",
+        "url": "https://www.homes.co.jp/chintai/room/c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2/",
+        "keptId": "a1147773c8b17714748beb337e01478dee33a8c0",
         "reason": "same_property_less_detail",
         "richness": 27,
         "keptRichness": 27
@@ -228,14 +240,6 @@
         "reason": "same_property_less_detail",
         "richness": 25,
         "keptRichness": 28
-      },
-      {
-        "id": "1e7ac42c55f724a97d6eb92498cb7928ddb5af15",
-        "url": "https://www.homes.co.jp/chintai/room/1e7ac42c55f724a97d6eb92498cb7928ddb5af15/",
-        "keptId": "d872bcb981b75f733234051054b797ebaca1a317",
-        "reason": "same_property_less_detail",
-        "richness": 20,
-        "keptRichness": 27
       }
     ]
   },
@@ -353,7 +357,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/26",
+        "publishedText": "情報公開日\n\n2026/10/25",
         "lat": 35.786403244124,
         "lon": 139.7001326152,
         "address": "東京都北区浮間３丁目12-5",
@@ -378,8 +382,8 @@
       "yearBuilt": 1999,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-26",
-      "publishedText": "情報公開日\n\n2026/11/26"
+      "publishedAt": "2026-10-25",
+      "publishedText": "情報公開日\n\n2026/10/25"
     },
     {
       "id": "c28aebb5e4a002618a7fce3d7bdbe4b75f4206db",
@@ -459,7 +463,7 @@
       "id": "d872bcb981b75f733234051054b797ebaca1a317",
       "url": "https://www.homes.co.jp/chintai/room/d872bcb981b75f733234051054b797ebaca1a317/",
       "title": "都営新宿線 曙橋駅 徒歩3分の賃貸マンション",
-      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F158732%2Frent%2F2310%2F2%2F1%2F45lx.jpg",
+      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F125638%2Frent%2F80991%2F2%2F1%2F4zq0.jpg",
       "priceText": "26.5万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -497,7 +501,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/05",
+        "publishedText": "情報公開日\n\n2026/11/03",
         "lat": 35.69369207967,
         "lon": 139.72294162788,
         "address": "東京都新宿区市谷仲之町2-7",
@@ -505,7 +509,7 @@
         "yearBuilt": 2004,
         "builtText": "2004年10月",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F158732%2Frent%2F2310%2F2%2F1%2F45lx.jpg",
+        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F125638%2Frent%2F80991%2F2%2F1%2F4zq0.jpg",
         "shikikinText": "1ヶ月",
         "reikinText": "1ヶ月",
         "guaranteeText": "-",
@@ -522,8 +526,8 @@
       "yearBuilt": 2004,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-05",
-      "publishedText": "情報公開日\n\n2026/11/05",
+      "publishedAt": "2026-11-03",
+      "publishedText": "情報公開日\n\n2026/11/03",
       "dedupedFrom": [
         "1e7ac42c55f724a97d6eb92498cb7928ddb5af15"
       ]
@@ -642,7 +646,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/08/06",
+        "publishedText": "情報公開日\n\n2026/10/05",
         "lat": 35.775446751384,
         "lon": 139.72273946672,
         "address": "東京都北区赤羽南１丁目1-10",
@@ -667,8 +671,8 @@
       "yearBuilt": 1998,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-08-06",
-      "publishedText": "情報公開日\n\n2026/08/06"
+      "publishedAt": "2026-10-05",
+      "publishedText": "情報公開日\n\n2026/10/05"
     },
     {
       "id": "5426cc222b3fd103a02d6e29328c798c0b8bf955",
@@ -1035,10 +1039,10 @@
       ]
     },
     {
-      "id": "c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2",
-      "url": "https://www.homes.co.jp/chintai/room/c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2/",
+      "id": "a1147773c8b17714748beb337e01478dee33a8c0",
+      "url": "https://www.homes.co.jp/chintai/room/a1147773c8b17714748beb337e01478dee33a8c0/",
       "title": "ラビ学芸大学",
-      "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=https%3A%2F%2Fimg-hc.s3-ap-northeast-1.amazonaws.com%2Fimg%2Froom%2F14615%2F14615361%2F14615361_2.jpg%3F20261124093909",
+      "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2Fc9779473-d327-4fb6-b3a4-de8a042fe86d_property_picture_9533_large.jpg",
       "priceText": "30万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -1046,7 +1050,7 @@
       "exclusiveAreaText": "88.52m²",
       "builtText": "築25年",
       "walkMinutes": 12,
-      "address": "東京都世田谷区下馬5丁目27-15",
+      "address": "東京都世田谷区下馬５丁目27-15",
       "managementFeeText": "20,000円",
       "shikikinText": "1ヶ月",
       "reikinText": "1ヶ月",
@@ -1076,15 +1080,15 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/06/07",
-        "lat": 35.63580533495,
-        "lon": 139.68398920204,
-        "address": "東京都世田谷区下馬5丁目27-15",
+        "publishedText": "情報公開日\n\n2026/11/08",
+        "lat": 35.635803668841,
+        "lon": 139.68400308982,
+        "address": "東京都世田谷区下馬５丁目27-15",
         "postalCode": "1540002",
         "yearBuilt": 2002,
         "builtText": "2002年5月",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=https%3A%2F%2Fimg-hc.s3-ap-northeast-1.amazonaws.com%2Fimg%2Froom%2F14615%2F14615361%2F14615361_2.jpg%3F20261124093909",
+        "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2Fc9779473-d327-4fb6-b3a4-de8a042fe86d_property_picture_9533_large.jpg",
         "shikikinText": "1ヶ月",
         "reikinText": "1ヶ月",
         "guaranteeText": "-",
@@ -1092,20 +1096,21 @@
         "managementFeeText": "20,000円",
         "availableText": "即時"
       },
-      "lat": 35.63580533495,
-      "lon": 139.68398920204,
+      "lat": 35.635803668841,
+      "lon": 139.68400308982,
       "locationAccuracy": "coordinates",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.63580533495%2C139.68398920204",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.635803668841%2C139.68400308982",
       "ward": "世田谷区",
       "wardEn": "Setagaya-ku",
       "yearBuilt": 2002,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-06-07",
-      "publishedText": "情報公開日\n\n2026/06/07",
+      "publishedAt": "2026-11-08",
+      "publishedText": "情報公開日\n\n2026/11/08",
       "dedupedFrom": [
-        "cf143d3aa99c4fd61b473b9bd007523e0d4a091b"
-      ]
+        "c70bd8b0dd3134f5ad2da4ddefe56eb43b61a5b2"
+      ],
+      "isNew": true
     },
     {
       "id": "3adf3a08a8d3a5bc384ce71475abe3d2d0122ce2",
@@ -1149,7 +1154,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/19",
+        "publishedText": "情報公開日\n\n2026/11/03",
         "lat": 35.635875904284,
         "lon": 139.65353317608,
         "address": "東京都世田谷区弦巻2丁目10-9",
@@ -1174,8 +1179,8 @@
       "yearBuilt": 2002,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-19",
-      "publishedText": "情報公開日\n\n2026/11/19",
+      "publishedAt": "2026-11-03",
+      "publishedText": "情報公開日\n\n2026/11/03",
       "dedupedFrom": [
         "ff272115bcfe99ef931fa80e164e55899fb1d79e"
       ]
@@ -1331,7 +1336,7 @@
       "buildingAreaText": "80.24m²",
       "exclusiveAreaText": "80.24m²",
       "builtText": "築30年",
-      "walkMinutes": 9,
+      "walkMinutes": 10,
       "address": "東京都品川区北品川６丁目6-11",
       "managementFeeText": "18,000円",
       "shikikinText": "1ヶ月",
