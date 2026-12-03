@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T04:55:58.397Z",
+  "scrapedAt": "2026-12-03T18:43:13.165Z",
   "source": "homes.co.jp",
   "type": "mansion_rent",
   "deal": "rent",
@@ -128,9 +128,9 @@
     "removedIds": []
   },
   "dedupe": {
-    "before": 25,
+    "before": 26,
     "after": 16,
-    "removedCount": 9,
+    "removedCount": 10,
     "clusters": 8,
     "removed": [
       {
@@ -158,11 +158,19 @@
         "keptRichness": 27
       },
       {
+        "id": "14047955b06e51d7f51b2ae9b8e8b1186124857b",
+        "url": "https://www.homes.co.jp/chintai/room/14047955b06e51d7f51b2ae9b8e8b1186124857b/",
+        "keptId": "5426cc222b3fd103a02d6e29328c798c0b8bf955",
+        "reason": "same_property_less_detail",
+        "richness": 26,
+        "keptRichness": 27
+      },
+      {
         "id": "1e7ac42c55f724a97d6eb92498cb7928ddb5af15",
         "url": "https://www.homes.co.jp/chintai/room/1e7ac42c55f724a97d6eb92498cb7928ddb5af15/",
         "keptId": "d872bcb981b75f733234051054b797ebaca1a317",
         "reason": "same_property_less_detail",
-        "richness": 20,
+        "richness": 26,
         "keptRichness": 27
       },
       {
@@ -195,7 +203,7 @@
         "keptId": "db3f4ff9246aeb6318b9880fce93880ae90c7246",
         "reason": "same_property_less_detail",
         "richness": 24,
-        "keptRichness": 28
+        "keptRichness": 25
       },
       {
         "id": "2d84e5a962d530d8e22b0abcfe9524f7663c90f4",
@@ -203,7 +211,7 @@
         "keptId": "db3f4ff9246aeb6318b9880fce93880ae90c7246",
         "reason": "same_property_less_detail",
         "richness": 24,
-        "keptRichness": 28
+        "keptRichness": 25
       }
     ]
   },
@@ -567,14 +575,15 @@
       "publishedAt": "2026-10-05",
       "publishedText": "情報公開日\n\n2026/10/05",
       "dedupedFrom": [
-        "c1b9583c38ac7fd7d72a546e8178328cc1d6cf14"
+        "c1b9583c38ac7fd7d72a546e8178328cc1d6cf14",
+        "14047955b06e51d7f51b2ae9b8e8b1186124857b"
       ]
     },
     {
       "id": "db3f4ff9246aeb6318b9880fce93880ae90c7246",
       "url": "https://www.homes.co.jp/chintai/room/db3f4ff9246aeb6318b9880fce93880ae90c7246/",
       "title": "東急東横線 祐天寺駅 徒歩15分の賃貸マンション",
-      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F147649%2Frent%2F236247%2F2%2F2%2F87a7.jpg",
+      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2Fadc890ba-e236-4e00-b41b-a3a7178b17c7_property_picture_2347_large.jpg",
       "priceText": "28.8万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -582,13 +591,13 @@
       "exclusiveAreaText": "82.71m²",
       "builtText": "築29年",
       "walkMinutes": 15,
-      "address": "東京都目黒区目黒４丁目23-17",
+      "address": "東京都目黒区目黒４丁目",
       "managementFeeText": "10,000円",
       "shikikinText": "1ヶ月",
       "reikinText": "1ヶ月",
       "guaranteeText": "-",
       "shikibikiText": "-",
-      "availableText": "即時",
+      "availableText": "相談",
       "deal": "rent",
       "matchedVia": [
         "station"
@@ -612,33 +621,33 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/09/08",
-        "lat": 35.632660562212,
-        "lon": 139.7000737948,
-        "address": "東京都目黒区目黒４丁目23-17",
+        "publishedText": "情報公開日\n\n2026/09/03",
+        "lat": 35.632648892207,
+        "lon": 139.69989936564,
+        "address": "東京都目黒区目黒４丁目",
         "postalCode": "1530063",
         "yearBuilt": 1998,
         "builtText": "1998年9月",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F147649%2Frent%2F236247%2F2%2F2%2F87a7.jpg",
+        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2Fadc890ba-e236-4e00-b41b-a3a7178b17c7_property_picture_2347_large.jpg",
         "shikikinText": "1ヶ月",
         "reikinText": "1ヶ月",
         "guaranteeText": "-",
         "shikibikiText": "-",
         "managementFeeText": "10,000円",
-        "availableText": "即時"
+        "availableText": "相談"
       },
-      "lat": 35.632660562212,
-      "lon": 139.7000737948,
+      "lat": 35.632648892207,
+      "lon": 139.69989936564,
       "locationAccuracy": "coordinates",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.632660562212%2C139.7000737948",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.632648892207%2C139.69989936564",
       "ward": "目黒区",
       "wardEn": "Meguro-ku",
       "yearBuilt": 1998,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-09-08",
-      "publishedText": "情報公開日\n\n2026/09/08",
+      "publishedAt": "2026-09-03",
+      "publishedText": "情報公開日\n\n2026/09/03",
       "dedupedFrom": [
         "333f90fe5701d4d791aab47eb543ba790895c3dd",
         "2d84e5a962d530d8e22b0abcfe9524f7663c90f4"
@@ -826,7 +835,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/26",
+        "publishedText": "情報公開日\n\n2026/11/17",
         "lat": 35.734453289496,
         "lon": 139.76326239531,
         "address": "東京都北区田端１丁目28-1",
@@ -851,8 +860,8 @@
       "yearBuilt": 1997,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-26",
-      "publishedText": "情報公開日\n\n2026/11/26",
+      "publishedAt": "2026-11-17",
+      "publishedText": "情報公開日\n\n2026/11/17",
       "dedupedFrom": [
         "96dab7c3e1f26207538fe5324bc9dd689ef52381"
       ]
@@ -1217,7 +1226,7 @@
       "id": "3628c9c01974fa3a9a6ca55c287d4152c441c536",
       "url": "https://www.homes.co.jp/chintai/room/3628c9c01974fa3a9a6ca55c287d4152c441c536/",
       "title": "クレッセント目黒青葉台",
-      "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2F16ae810696a8e0b78cbf319928acddaf_adm_import_1882_large.jpg",
+      "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F113000%2Frent%2F12079%2F1%2F2%2Fr7t1.jpg",
       "priceText": "33.8万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -1225,13 +1234,13 @@
       "exclusiveAreaText": "80.2m²",
       "builtText": "築30年",
       "walkMinutes": 6,
-      "address": "東京都目黒区青葉台１丁目",
+      "address": "東京都目黒区青葉台１丁目24-2",
       "managementFeeText": "20,000円",
       "shikikinText": "1ヶ月",
       "reikinText": "1ヶ月",
       "guaranteeText": "-",
       "shikibikiText": "-",
-      "availableText": "相談",
+      "availableText": "即時",
       "deal": "rent",
       "matchedVia": [
         "station"
@@ -1255,33 +1264,33 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/27",
-        "lat": 35.647144102264,
-        "lon": 139.69604077997,
-        "address": "東京都目黒区青葉台１丁目",
+        "publishedText": "情報公開日\n\n2026/10/22",
+        "lat": 35.647186875878,
+        "lon": 139.69606522062,
+        "address": "東京都目黒区青葉台１丁目24-2",
         "postalCode": "1530042",
         "yearBuilt": 1997,
-        "builtText": "1997年2月",
-        "structure": "SRC(鉄骨鉄筋コンクリート)",
-        "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2F16ae810696a8e0b78cbf319928acddaf_adm_import_1882_large.jpg",
+        "builtText": "1997年3月",
+        "structure": "RC(鉄筋コンクリート)",
+        "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F113000%2Frent%2F12079%2F1%2F2%2Fr7t1.jpg",
         "shikikinText": "1ヶ月",
         "reikinText": "1ヶ月",
         "guaranteeText": "-",
         "shikibikiText": "-",
         "managementFeeText": "20,000円",
-        "availableText": "相談"
+        "availableText": "即時"
       },
-      "lat": 35.647144102264,
-      "lon": 139.69604077997,
+      "lat": 35.647186875878,
+      "lon": 139.69606522062,
       "locationAccuracy": "coordinates",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.647144102264%2C139.69604077997",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.647186875878%2C139.69606522062",
       "ward": "目黒区",
       "wardEn": "Meguro-ku",
       "yearBuilt": 1997,
       "storeys": null,
-      "structure": "SRC(鉄骨鉄筋コンクリート)",
-      "publishedAt": "2026-11-27",
-      "publishedText": "情報公開日\n\n2026/11/27"
+      "structure": "RC(鉄筋コンクリート)",
+      "publishedAt": "2026-10-22",
+      "publishedText": "情報公開日\n\n2026/10/22"
     },
     {
       "id": "bad7ae10fdb632d62b7b71f83020168c7e44244c",

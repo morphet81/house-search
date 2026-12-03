@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T04:52:38.183Z",
+  "scrapedAt": "2026-12-03T18:39:51.314Z",
   "source": "homes.co.jp",
   "type": "tochi",
   "deal": "buy",
@@ -108,16 +108,19 @@
     "parking": true,
     "landAreaMinM2": 80
   },
-  "count": 9,
+  "count": 11,
   "delta": {
-    "addedCount": 0,
+    "addedCount": 2,
     "removedCount": 0,
-    "addedIds": [],
+    "addedIds": [
+      "b-37263040000144",
+      "b-35012180000071"
+    ],
     "removedIds": []
   },
   "dedupe": {
-    "before": 9,
-    "after": 9,
+    "before": 11,
+    "after": 11,
     "removedCount": 0,
     "clusters": 0,
     "removed": []
@@ -154,7 +157,7 @@
         "freeholdMention": true,
         "priceText": "4,180万円",
         "landAreaText": "140.56m²",
-        "publishedText": "情報公開日：2026/09/06（88日前 公開）",
+        "publishedText": "情報公開日：2026/09/06（89日前 公開）",
         "lat": 35.760240047734,
         "lon": 139.72996002103,
         "address": "東京都北区岸町2丁目",
@@ -180,7 +183,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-09-06",
-      "publishedText": "情報公開日：2026/09/06（88日前 公開）"
+      "publishedText": "情報公開日：2026/09/06（89日前 公開）"
     },
     {
       "id": "b-35012500000047",
@@ -213,7 +216,7 @@
         "freeholdMention": true,
         "priceText": "4,380万円",
         "landAreaText": "80.93m²",
-        "publishedText": "情報公開日：2026/11/05（28日前 公開）",
+        "publishedText": "情報公開日：2026/11/05（29日前 公開）",
         "lat": 35.766250029834,
         "lon": 139.71309010268,
         "address": "東京都北区西が丘2丁目",
@@ -239,12 +242,12 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-11-05",
-      "publishedText": "情報公開日：2026/11/05（28日前 公開）"
+      "publishedText": "情報公開日：2026/11/05（29日前 公開）"
     },
     {
       "id": "b-37260180000005",
       "url": "https://www.homes.co.jp/tochi/b-37260180000005/",
-      "title": "PR土地北区西が丘二丁目売地",
+      "title": "",
       "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3726018%2Fsale%2F5%2F2%2F1%2Fyl13.jpg",
       "priceText": "4,380万円",
       "madori": null,
@@ -252,7 +255,7 @@
       "buildingAreaText": null,
       "exclusiveAreaText": null,
       "builtText": null,
-      "walkMinutes": 13,
+      "walkMinutes": null,
       "address": "東京都北区西が丘2丁目",
       "googleMapsUrl": "https://www.google.com/maps?q=35.765948975089%2C139.71392809908",
       "deal": "buy",
@@ -272,7 +275,7 @@
         "freeholdMention": true,
         "priceText": "4,380万円",
         "landAreaText": "80.93m²",
-        "publishedText": "情報公開日：2026/10/03（61日前 公開）",
+        "publishedText": "情報公開日：2026/10/03（62日前 公開）",
         "lat": 35.765948975089,
         "lon": 139.71392809908,
         "address": "東京都北区西が丘2丁目",
@@ -298,7 +301,67 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-10-03",
-      "publishedText": "情報公開日：2026/10/03（61日前 公開）"
+      "publishedText": "情報公開日：2026/10/03（62日前 公開）"
+    },
+    {
+      "id": "b-37263040000144",
+      "url": "https://www.homes.co.jp/tochi/b-37263040000144/",
+      "title": "",
+      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3726304%2Fsale%2F144%2F2%2F1%2Fi59j.jpg",
+      "priceText": "5,580万円",
+      "madori": null,
+      "landAreaText": "81.53m²",
+      "buildingAreaText": null,
+      "exclusiveAreaText": null,
+      "builtText": null,
+      "walkMinutes": null,
+      "address": "東京都北区滝野川5丁目",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.746093225058%2C139.72683363449",
+      "deal": "buy",
+      "matchedVia": [
+        "ku",
+        "station"
+      ],
+      "priceManYen": 5580,
+      "landAreaM2": 81.53,
+      "detail": {
+        "landRight": "所有権",
+        "leaseType": null,
+        "zoning": "第一種住居地域",
+        "cityPlan": "市街化区域",
+        "landUse": "宅地",
+        "rebuildForbidden": false,
+        "freeholdMention": true,
+        "priceText": "5,580万円",
+        "landAreaText": "81.53m²",
+        "publishedText": "情報公開日：2026/12/03（1日前 公開）",
+        "lat": 35.746093225058,
+        "lon": 139.72683363449,
+        "address": "東京都北区滝野川5丁目",
+        "postalCode": "114-0023",
+        "yearBuilt": null,
+        "builtText": null,
+        "structure": null,
+        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3726304%2Fsale%2F144%2F2%2F1%2Fi59j.jpg",
+        "shikikinText": null,
+        "reikinText": null,
+        "guaranteeText": null,
+        "shikibikiText": null,
+        "managementFeeText": null,
+        "availableText": null
+      },
+      "lat": 35.746093225058,
+      "lon": 139.72683363449,
+      "locationAccuracy": "coordinates",
+      "ward": "北区",
+      "wardEn": "Kita-ku",
+      "yearBuilt": null,
+      "buildingAgeYears": null,
+      "storeys": null,
+      "structure": null,
+      "publishedAt": "2026-12-03",
+      "publishedText": "情報公開日：2026/12/03（1日前 公開）",
+      "isNew": true
     },
     {
       "id": "b-1388540011562",
@@ -331,7 +394,7 @@
         "freeholdMention": true,
         "priceText": "5,955万円",
         "landAreaText": "96.09m²",
-        "publishedText": "情報公開日：2026/09/16（78日前 公開）",
+        "publishedText": "情報公開日：2026/09/16（79日前 公開）",
         "lat": 35.761072139682,
         "lon": 139.72859704786,
         "address": "東京都北区岸町2丁目",
@@ -357,7 +420,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-09-16",
-      "publishedText": "情報公開日：2026/09/16（78日前 公開）"
+      "publishedText": "情報公開日：2026/09/16（79日前 公開）"
     },
     {
       "id": "b-1571620000352",
@@ -390,7 +453,7 @@
         "freeholdMention": true,
         "priceText": "5,955万円",
         "landAreaText": "96.09m²",
-        "publishedText": "情報公開日：2026/09/05（89日前 公開）",
+        "publishedText": "情報公開日：2026/09/05（90日前 公開）",
         "lat": 35.760240047734,
         "lon": 139.72996002103,
         "address": "東京都北区岸町2丁目",
@@ -416,7 +479,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-09-05",
-      "publishedText": "情報公開日：2026/09/05（89日前 公開）"
+      "publishedText": "情報公開日：2026/09/05（90日前 公開）"
     },
     {
       "id": "b-1004580046269",
@@ -448,7 +511,7 @@
         "freeholdMention": true,
         "priceText": "5,980万円",
         "landAreaText": "94.76m²",
-        "publishedText": "情報公開日：2026/10/02（62日前 公開）",
+        "publishedText": "情報公開日：2026/10/02（63日前 公開）",
         "lat": 35.757169759255,
         "lon": 139.70624993916,
         "address": "東京都板橋区大和町",
@@ -474,7 +537,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-10-02",
-      "publishedText": "情報公開日：2026/10/02（62日前 公開）"
+      "publishedText": "情報公開日：2026/10/02（63日前 公開）"
     },
     {
       "id": "b-1004590049559",
@@ -506,7 +569,7 @@
         "freeholdMention": true,
         "priceText": "5,980万円",
         "landAreaText": "94.76m²",
-        "publishedText": "情報公開日：2026/10/02（62日前 公開）",
+        "publishedText": "情報公開日：2026/10/02（63日前 公開）",
         "lat": 35.757169759255,
         "lon": 139.70624993916,
         "address": "東京都板橋区大和町",
@@ -532,7 +595,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-10-02",
-      "publishedText": "情報公開日：2026/10/02（62日前 公開）"
+      "publishedText": "情報公開日：2026/10/02（63日前 公開）"
     },
     {
       "id": "b-1571620000315",
@@ -565,7 +628,7 @@
         "freeholdMention": true,
         "priceText": "5,980万円",
         "landAreaText": "81.15m²",
-        "publishedText": "情報公開日：2026/08/11（114日前 公開）",
+        "publishedText": "情報公開日：2026/08/11（115日前 公開）",
         "lat": 35.759669954583,
         "lon": 139.72407998853,
         "address": "東京都北区上十条1丁目",
@@ -591,7 +654,66 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-08-11",
-      "publishedText": "情報公開日：2026/08/11（114日前 公開）"
+      "publishedText": "情報公開日：2026/08/11（115日前 公開）"
+    },
+    {
+      "id": "b-35012180000071",
+      "url": "https://www.homes.co.jp/tochi/b-35012180000071/",
+      "title": "",
+      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501218%2Fsale%2F71%2F2%2F1%2Fhc2h.jpg",
+      "priceText": "5,980万円",
+      "madori": null,
+      "landAreaText": "90.78m²",
+      "buildingAreaText": null,
+      "exclusiveAreaText": null,
+      "builtText": null,
+      "walkMinutes": null,
+      "address": "東京都板橋区富士見町",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.762244770389%2C139.69690053021",
+      "deal": "buy",
+      "matchedVia": [
+        "station"
+      ],
+      "priceManYen": 5980,
+      "landAreaM2": 90.78,
+      "detail": {
+        "landRight": "所有権",
+        "leaseType": null,
+        "zoning": "第一種住居地域",
+        "cityPlan": "市街化区域",
+        "landUse": "宅地",
+        "rebuildForbidden": false,
+        "freeholdMention": true,
+        "priceText": "5,980万円",
+        "landAreaText": "90.78m²",
+        "publishedText": "情報公開日：2026/12/03（1日前 公開）",
+        "lat": 35.762244770389,
+        "lon": 139.69690053021,
+        "address": "東京都板橋区富士見町",
+        "postalCode": "174-0062",
+        "yearBuilt": null,
+        "builtText": null,
+        "structure": null,
+        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501218%2Fsale%2F71%2F2%2F1%2Fhc2h.jpg",
+        "shikikinText": null,
+        "reikinText": null,
+        "guaranteeText": null,
+        "shikibikiText": null,
+        "managementFeeText": "・修繕積立金",
+        "availableText": null
+      },
+      "lat": 35.762244770389,
+      "lon": 139.69690053021,
+      "locationAccuracy": "coordinates",
+      "ward": "板橋区",
+      "wardEn": "Itabashi-ku",
+      "yearBuilt": null,
+      "buildingAgeYears": null,
+      "storeys": null,
+      "structure": null,
+      "publishedAt": "2026-12-03",
+      "publishedText": "情報公開日：2026/12/03（1日前 公開）",
+      "isNew": true
     },
     {
       "id": "b-85920000048",
@@ -623,7 +745,7 @@
         "freeholdMention": true,
         "priceText": "5,980万円",
         "landAreaText": "94.76m²",
-        "publishedText": "情報公開日：2026/10/17（47日前 公開）",
+        "publishedText": "情報公開日：2026/10/17（48日前 公開）",
         "lat": 35.757158094542,
         "lon": 139.70627382649,
         "address": "東京都板橋区大和町1-8",
@@ -649,7 +771,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-10-17",
-      "publishedText": "情報公開日：2026/10/17（47日前 公開）"
+      "publishedText": "情報公開日：2026/10/17（48日前 公開）"
     }
   ]
 }
