@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-02T14:19:14.531Z",
+  "scrapedAt": "2026-12-03T04:51:04.462Z",
   "source": "homes.co.jp",
   "type": "mansion",
   "deal": "buy",
@@ -119,24 +119,24 @@
     "houseAgeYearsMax": 35,
     "houseAgeQueryStep": 35
   },
-  "count": 22,
+  "count": 21,
   "delta": {
-    "addedCount": 3,
-    "removedCount": 2,
+    "addedCount": 2,
+    "removedCount": 3,
     "addedIds": [
-      "b-1358110012731",
-      "b-1539700001082",
-      "b-1357690021159"
+      "b-1216390038582",
+      "b-1230340085079"
     ],
     "removedIds": [
-      "b-1267650038948",
-      "b-1539700001084"
+      "b-1358110012731",
+      "b-1251460111042",
+      "b-1370910001914"
     ]
   },
   "dedupe": {
-    "before": 27,
-    "after": 22,
-    "removedCount": 5,
+    "before": 25,
+    "after": 21,
+    "removedCount": 4,
     "clusters": 4,
     "removed": [
       {
@@ -156,46 +156,97 @@
         "keptRichness": 29
       },
       {
+        "id": "b-1526290002105",
+        "url": "https://www.homes.co.jp/mansion/b-1526290002105/",
+        "keptId": "b-1216390038582",
+        "reason": "same_property_less_detail",
+        "richness": 27,
+        "keptRichness": 27
+      },
+      {
         "id": "b-1267650035049",
         "url": "https://www.homes.co.jp/mansion/b-1267650035049/",
         "keptId": "b-1192950012894",
         "reason": "same_property_less_detail",
         "richness": 28,
         "keptRichness": 30
-      },
-      {
-        "id": "b-1216390038582",
-        "url": "https://www.homes.co.jp/mansion/b-1216390038582/",
-        "keptId": "b-1358110012731",
-        "reason": "same_property_less_detail",
-        "richness": 28,
-        "keptRichness": 31
-      },
-      {
-        "id": "b-1526290002105",
-        "url": "https://www.homes.co.jp/mansion/b-1526290002105/",
-        "keptId": "b-1358110012731",
-        "reason": "same_property_less_detail",
-        "richness": 27,
-        "keptRichness": 31
       }
     ]
   },
   "listings": [
     {
-      "id": "b-1358110012731",
-      "url": "https://www.homes.co.jp/mansion/b-1358110012731/",
-      "title": "中古マンションダイアパレスグランデューロ板橋壱番館 201/ 2階PR",
-      "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F135811%2Fsale%2F12731%2F11%2F3%2Ffvvp.jpg",
-      "priceText": "6,780万円",
-      "madori": null,
-      "landAreaText": "80.2m²",
-      "buildingAreaText": "80.2m² 4LDK",
-      "exclusiveAreaText": "80.2m² 4LDK",
+      "id": "b-35012170000023",
+      "url": "https://www.homes.co.jp/mansion/b-35012170000023/",
+      "title": "",
+      "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501217%2Fsale%2F23%2F2%2F1%2Fz3sj.jpg",
+      "priceText": "6,480万円",
+      "madori": "3LDK",
+      "landAreaText": "80.04m²",
+      "buildingAreaText": "80.04m²",
+      "exclusiveAreaText": "80.04m²",
       "builtText": null,
-      "walkMinutes": 13,
-      "address": "東京都板橋区前野町4丁目1-6",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.769575687236%2C139.68938254138",
+      "walkMinutes": null,
+      "address": "東京都板橋区大原町",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.7700927844%2C139.69727046046",
+      "deal": "buy",
+      "matchedVia": [
+        "station"
+      ],
+      "priceManYen": 6480,
+      "exclusiveAreaM2": 80.04,
+      "buildingAreaM2": 80.04,
+      "detail": {
+        "landRight": "所有権",
+        "leaseType": null,
+        "zoning": "準工業地域",
+        "cityPlan": null,
+        "landUse": null,
+        "rebuildForbidden": false,
+        "freeholdMention": true,
+        "priceText": null,
+        "landAreaText": null,
+        "publishedText": "情報公開日：2026/10/29（35日前 公開）",
+        "lat": 35.7700927844,
+        "lon": 139.69727046046,
+        "address": "東京都板橋区大原町",
+        "postalCode": "174-0061",
+        "yearBuilt": 2005,
+        "builtText": "2005年2月（築22年）",
+        "structure": "RC(鉄筋コンクリート)",
+        "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501217%2Fsale%2F23%2F2%2F1%2Fz3sj.jpg",
+        "shikikinText": null,
+        "reikinText": null,
+        "guaranteeText": null,
+        "shikibikiText": null,
+        "managementFeeText": "11,900円",
+        "availableText": null
+      },
+      "lat": 35.7700927844,
+      "lon": 139.69727046046,
+      "locationAccuracy": "coordinates",
+      "ward": "板橋区",
+      "wardEn": "Itabashi-ku",
+      "yearBuilt": 2005,
+      "buildingAgeYears": 22,
+      "storeys": null,
+      "structure": "RC(鉄筋コンクリート)",
+      "publishedAt": "2026-10-29",
+      "publishedText": "情報公開日：2026/10/29（35日前 公開）"
+    },
+    {
+      "id": "b-1216390038582",
+      "url": "https://www.homes.co.jp/mansion/b-1216390038582/",
+      "title": "",
+      "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F121639%2Fsale%2F38582%2F2%2F9%2Fmzh3.jpg",
+      "priceText": "6,780万円",
+      "madori": "4LDK",
+      "landAreaText": "80.2m²",
+      "buildingAreaText": "80.2m²",
+      "exclusiveAreaText": "80.2m²",
+      "builtText": null,
+      "walkMinutes": null,
+      "address": "東京都板橋区前野町4丁目",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.769392651025%2C139.68933421953",
       "deal": "buy",
       "matchedVia": [
         "station"
@@ -206,22 +257,22 @@
       "detail": {
         "landRight": "所有権",
         "leaseType": null,
-        "zoning": "第一種中高層住居専用地域",
+        "zoning": "準工業地域",
         "cityPlan": null,
         "landUse": null,
         "rebuildForbidden": false,
         "freeholdMention": true,
-        "priceText": null,
+        "priceText": "6,780万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/12（51日前 公開）",
-        "lat": 35.769575687236,
-        "lon": 139.68938254138,
-        "address": "東京都板橋区前野町4丁目1-6",
+        "publishedText": "情報公開日：2026/06/20（166日前 公開）",
+        "lat": 35.769392651025,
+        "lon": 139.68933421953,
+        "address": "東京都板橋区前野町4丁目",
         "postalCode": "174-0063",
         "yearBuilt": 2002,
         "builtText": "2002年9月（築25年）",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F135811%2Fsale%2F12731%2F11%2F3%2Ffvvp.jpg",
+        "imageUrl": "https://image4.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F121639%2Fsale%2F38582%2F2%2F9%2Fmzh3.jpg",
         "shikikinText": null,
         "reikinText": null,
         "guaranteeText": null,
@@ -229,8 +280,8 @@
         "managementFeeText": "12,200円",
         "availableText": null
       },
-      "lat": 35.769575687236,
-      "lon": 139.68938254138,
+      "lat": 35.769392651025,
+      "lon": 139.68933421953,
       "locationAccuracy": "coordinates",
       "ward": "板橋区",
       "wardEn": "Itabashi-ku",
@@ -238,10 +289,9 @@
       "buildingAgeYears": 25,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-10-12",
-      "publishedText": "情報公開日：2026/10/12（51日前 公開）",
+      "publishedAt": "2026-06-20",
+      "publishedText": "情報公開日：2026/06/20（166日前 公開）",
       "dedupedFrom": [
-        "b-1216390038582",
         "b-1526290002105"
       ],
       "isNew": true
@@ -278,7 +328,7 @@
         "freeholdMention": true,
         "priceText": "6,790万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/17（46日前 公開）",
+        "publishedText": "情報公開日：2026/10/17（47日前 公開）",
         "lat": 35.786563505494,
         "lon": 139.72094361564,
         "address": "東京都北区岩淵町",
@@ -304,72 +354,13 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-17",
-      "publishedText": "情報公開日：2026/10/17（46日前 公開）"
+      "publishedText": "情報公開日：2026/10/17（47日前 公開）"
     },
     {
-      "id": "b-35012170000023",
-      "url": "https://www.homes.co.jp/mansion/b-35012170000023/",
+      "id": "b-1230340085079",
+      "url": "https://www.homes.co.jp/mansion/b-1230340085079/",
       "title": "",
-      "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501217%2Fsale%2F23%2F2%2F1%2Fz3sj.jpg",
-      "priceText": "6,880万円",
-      "madori": "3LDK",
-      "landAreaText": "80.04m²",
-      "buildingAreaText": "80.04m²",
-      "exclusiveAreaText": "80.04m²",
-      "builtText": null,
-      "walkMinutes": null,
-      "address": "東京都板橋区大原町",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.7700927844%2C139.69727046046",
-      "deal": "buy",
-      "matchedVia": [
-        "station"
-      ],
-      "priceManYen": 6880,
-      "exclusiveAreaM2": 80.04,
-      "buildingAreaM2": 80.04,
-      "detail": {
-        "landRight": "所有権",
-        "leaseType": null,
-        "zoning": "準工業地域",
-        "cityPlan": null,
-        "landUse": null,
-        "rebuildForbidden": false,
-        "freeholdMention": true,
-        "priceText": "6,880万円",
-        "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/29（34日前 公開）",
-        "lat": 35.7700927844,
-        "lon": 139.69727046046,
-        "address": "東京都板橋区大原町",
-        "postalCode": "174-0061",
-        "yearBuilt": 2005,
-        "builtText": "2005年2月（築22年）",
-        "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501217%2Fsale%2F23%2F2%2F1%2Fz3sj.jpg",
-        "shikikinText": null,
-        "reikinText": null,
-        "guaranteeText": null,
-        "shikibikiText": null,
-        "managementFeeText": "11,900円",
-        "availableText": null
-      },
-      "lat": 35.7700927844,
-      "lon": 139.69727046046,
-      "locationAccuracy": "coordinates",
-      "ward": "板橋区",
-      "wardEn": "Itabashi-ku",
-      "yearBuilt": 2005,
-      "buildingAgeYears": 22,
-      "storeys": null,
-      "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-10-29",
-      "publishedText": "情報公開日：2026/10/29（34日前 公開）"
-    },
-    {
-      "id": "b-1251460111042",
-      "url": "https://www.homes.co.jp/mansion/b-1251460111042/",
-      "title": "",
-      "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F125146%2Fsale%2F111042%2F11%2F5%2Fbw3x.jpg",
+      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F123034%2Fsale%2F85079%2F11%2F7%2Fmin3.jpg",
       "priceText": "6,980万円",
       "madori": "3LDK",
       "landAreaText": "78.45m²",
@@ -397,7 +388,7 @@
         "freeholdMention": true,
         "priceText": "6,980万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/08/27（97日前 公開）",
+        "publishedText": "情報公開日：2026/09/04（90日前 公開）",
         "lat": 35.79211277634,
         "lon": 139.69633381942,
         "address": "東京都北区浮間2丁目",
@@ -405,7 +396,7 @@
         "yearBuilt": 2002,
         "builtText": "2002年1月（築25年）",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image3.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F125146%2Fsale%2F111042%2F11%2F5%2Fbw3x.jpg",
+        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F123034%2Fsale%2F85079%2F11%2F7%2Fmin3.jpg",
         "shikikinText": null,
         "reikinText": null,
         "guaranteeText": null,
@@ -422,8 +413,9 @@
       "buildingAgeYears": 25,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-08-27",
-      "publishedText": "情報公開日：2026/08/27（97日前 公開）"
+      "publishedAt": "2026-09-04",
+      "publishedText": "情報公開日：2026/09/04（90日前 公開）",
+      "isNew": true
     },
     {
       "id": "b-35012180000053",
@@ -456,7 +448,7 @@
         "freeholdMention": true,
         "priceText": "6,980万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/06（26日前 公開）",
+        "publishedText": "情報公開日：2026/11/06（27日前 公開）",
         "lat": 35.76481245773,
         "lon": 139.6939567884,
         "address": "東京都板橋区前野町1丁目",
@@ -482,7 +474,7 @@
       "storeys": null,
       "structure": "SRC(鉄骨鉄筋コンクリート)",
       "publishedAt": "2026-11-06",
-      "publishedText": "情報公開日：2026/11/06（26日前 公開）"
+      "publishedText": "情報公開日：2026/11/06（27日前 公開）"
     },
     {
       "id": "b-35012500000049",
@@ -516,7 +508,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/05（27日前 公開）",
+        "publishedText": "情報公開日：2026/11/05（28日前 公開）",
         "lat": 35.785217751499,
         "lon": 139.70786617155,
         "address": "東京都北区赤羽北2丁目",
@@ -542,7 +534,7 @@
       "storeys": null,
       "structure": "SRC(鉄骨鉄筋コンクリート)",
       "publishedAt": "2026-11-05",
-      "publishedText": "情報公開日：2026/11/05（27日前 公開）"
+      "publishedText": "情報公開日：2026/11/05（28日前 公開）"
     },
     {
       "id": "b-1421770031666",
@@ -575,7 +567,7 @@
         "freeholdMention": true,
         "priceText": "7,000万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/15（17日前 公開）",
+        "publishedText": "情報公開日：2026/11/15（18日前 公開）",
         "lat": 35.739009937341,
         "lon": 139.71946982356,
         "address": "東京都豊島区上池袋3丁目12-16",
@@ -601,7 +593,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-11-15",
-      "publishedText": "情報公開日：2026/11/15（17日前 公開）"
+      "publishedText": "情報公開日：2026/11/15（18日前 公開）"
     },
     {
       "id": "b-39051320000355",
@@ -634,7 +626,7 @@
         "freeholdMention": true,
         "priceText": "7,350万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/23（40日前 公開）",
+        "publishedText": "情報公開日：2026/10/23（41日前 公開）",
         "lat": 35.767350511443,
         "lon": 139.69420055435,
         "address": "東京都板橋区前野町3丁目33-1",
@@ -660,7 +652,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-23",
-      "publishedText": "情報公開日：2026/10/23（40日前 公開）"
+      "publishedText": "情報公開日：2026/10/23（41日前 公開）"
     },
     {
       "id": "b-1370910001891",
@@ -693,7 +685,7 @@
         "freeholdMention": true,
         "priceText": "7,999万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/09（54日前 公開）",
+        "publishedText": "情報公開日：2026/10/09（55日前 公開）",
         "lat": 35.780196393495,
         "lon": 139.68786390949,
         "address": "東京都板橋区坂下1丁目4-10",
@@ -719,7 +711,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-09",
-      "publishedText": "情報公開日：2026/10/09（54日前 公開）"
+      "publishedText": "情報公開日：2026/10/09（55日前 公開）"
     },
     {
       "id": "b-8410151347",
@@ -752,7 +744,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/17（46日前 公開）",
+        "publishedText": "情報公開日：2026/10/17（47日前 公開）",
         "lat": 35.770475540783,
         "lon": 139.69808370918,
         "address": "東京都板橋区大原町13-12",
@@ -778,7 +770,7 @@
       "storeys": null,
       "structure": "SRC(鉄骨鉄筋コンクリート)",
       "publishedAt": "2026-10-17",
-      "publishedText": "情報公開日：2026/10/17（46日前 公開）"
+      "publishedText": "情報公開日：2026/10/17（47日前 公開）"
     },
     {
       "id": "b-1539700001082",
@@ -811,7 +803,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/07/03（152日前 公開）",
+        "publishedText": "情報公開日：2026/07/03（153日前 公開）",
         "lat": 35.768333853183,
         "lon": 139.74016493801,
         "address": "東京都北区豊島8丁目27-18",
@@ -837,11 +829,10 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-07-03",
-      "publishedText": "情報公開日：2026/07/03（152日前 公開）",
+      "publishedText": "情報公開日：2026/07/03（153日前 公開）",
       "dedupedFrom": [
         "b-1216390038880"
-      ],
-      "isNew": true
+      ]
     },
     {
       "id": "b-35007040000509",
@@ -874,7 +865,7 @@
         "freeholdMention": true,
         "priceText": "8,480万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/10（22日前 公開）",
+        "publishedText": "情報公開日：2026/11/10（23日前 公開）",
         "lat": 35.759685414186,
         "lon": 139.72056028727,
         "address": "東京都板橋区本町",
@@ -900,7 +891,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-11-10",
-      "publishedText": "情報公開日：2026/11/10（22日前 公開）"
+      "publishedText": "情報公開日：2026/11/10（23日前 公開）"
     },
     {
       "id": "b-35006130000091",
@@ -933,7 +924,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/09/27（66日前 公開）",
+        "publishedText": "情報公開日：2026/09/27（67日前 公開）",
         "lat": 35.779925787916,
         "lon": 139.73673365123,
         "address": "東京都北区志茂3丁目",
@@ -959,7 +950,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-09-27",
-      "publishedText": "情報公開日：2026/09/27（66日前 公開）"
+      "publishedText": "情報公開日：2026/09/27（67日前 公開）"
     },
     {
       "id": "b-1370910001900",
@@ -993,7 +984,7 @@
         "freeholdMention": true,
         "priceText": "9,280万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/20（43日前 公開）",
+        "publishedText": "情報公開日：2026/10/20（44日前 公開）",
         "lat": 35.753381999247,
         "lon": 139.73248063853,
         "address": "東京都北区王子本町1丁目13-6",
@@ -1019,7 +1010,7 @@
       "storeys": null,
       "structure": "SRC(鉄骨鉄筋コンクリート)",
       "publishedAt": "2026-10-20",
-      "publishedText": "情報公開日：2026/10/20（43日前 公開）"
+      "publishedText": "情報公開日：2026/10/20（44日前 公開）"
     },
     {
       "id": "b-1261160003709",
@@ -1052,7 +1043,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/09/05（88日前 公開）",
+        "publishedText": "情報公開日：2026/09/05（89日前 公開）",
         "lat": 35.619228404354,
         "lon": 139.6874665139,
         "address": "東京都目黒区碑文谷1丁目26-18",
@@ -1078,7 +1069,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-09-05",
-      "publishedText": "情報公開日：2026/09/05（88日前 公開）"
+      "publishedText": "情報公開日：2026/09/05（89日前 公開）"
     },
     {
       "id": "b-1370910001885",
@@ -1112,7 +1103,7 @@
         "freeholdMention": true,
         "priceText": "9,980万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/08（55日前 公開）",
+        "publishedText": "情報公開日：2026/10/08（56日前 公開）",
         "lat": 35.749613048311,
         "lon": 139.73504973855,
         "address": "東京都北区滝野川2丁目6-7",
@@ -1138,7 +1129,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-08",
-      "publishedText": "情報公開日：2026/10/08（55日前 公開）"
+      "publishedText": "情報公開日：2026/10/08（56日前 公開）"
     },
     {
       "id": "b-1476140000712",
@@ -1171,7 +1162,7 @@
         "freeholdMention": true,
         "priceText": "9,990万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/08/03（121日前 公開）",
+        "publishedText": "情報公開日：2026/08/03（122日前 公開）",
         "lat": 35.756469586109,
         "lon": 139.7175923359,
         "address": "東京都板橋区加賀1丁目21-1",
@@ -1197,66 +1188,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-08-03",
-      "publishedText": "情報公開日：2026/08/03（121日前 公開）"
-    },
-    {
-      "id": "b-1370910001914",
-      "url": "https://www.homes.co.jp/mansion/b-1370910001914/",
-      "title": "中古マンショングランフィーネ加賀 421/ 4階PR",
-      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2Fca1d57df%2F15994_25138_3_132000_132000.jpg%3Ft%3D20261102153539",
-      "priceText": "10,390万円",
-      "madori": null,
-      "landAreaText": "82.12m²",
-      "buildingAreaText": "82.12m² 4LDK",
-      "exclusiveAreaText": "82.12m² 4LDK",
-      "builtText": null,
-      "walkMinutes": 9,
-      "address": "東京都板橋区加賀1丁目14-1",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.755036933105%2C139.71622084358",
-      "deal": "buy",
-      "matchedVia": [
-        "station"
-      ],
-      "priceManYen": 10390,
-      "exclusiveAreaM2": 82.12,
-      "buildingAreaM2": 82.12,
-      "detail": {
-        "landRight": "所有権",
-        "leaseType": null,
-        "zoning": null,
-        "cityPlan": null,
-        "landUse": null,
-        "rebuildForbidden": false,
-        "freeholdMention": true,
-        "priceText": "10,390万円",
-        "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/02（30日前 公開）",
-        "lat": 35.755036933105,
-        "lon": 139.71622084358,
-        "address": "東京都板橋区加賀1丁目14-1",
-        "postalCode": "173-0003",
-        "yearBuilt": 1998,
-        "builtText": "1998年2月（築29年）",
-        "structure": "SRC(鉄骨鉄筋コンクリート)",
-        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2Fca1d57df%2F15994_25138_3_132000_132000.jpg%3Ft%3D20261102153539",
-        "shikikinText": null,
-        "reikinText": null,
-        "guaranteeText": null,
-        "shikibikiText": null,
-        "managementFeeText": "10,520円",
-        "availableText": null
-      },
-      "lat": 35.755036933105,
-      "lon": 139.71622084358,
-      "locationAccuracy": "coordinates",
-      "ward": "板橋区",
-      "wardEn": "Itabashi-ku",
-      "yearBuilt": 1998,
-      "buildingAgeYears": 29,
-      "storeys": null,
-      "structure": "SRC(鉄骨鉄筋コンクリート)",
-      "publishedAt": "2026-11-02",
-      "publishedText": "情報公開日：2026/11/02（30日前 公開）"
+      "publishedText": "情報公開日：2026/08/03（122日前 公開）"
     },
     {
       "id": "b-1370910001884",
@@ -1289,7 +1221,7 @@
         "freeholdMention": true,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/08（55日前 公開）",
+        "publishedText": "情報公開日：2026/10/08（56日前 公開）",
         "lat": 35.743886008149,
         "lon": 139.73849662058,
         "address": "東京都北区西ケ原3丁目57-17",
@@ -1315,7 +1247,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-08",
-      "publishedText": "情報公開日：2026/10/08（55日前 公開）",
+      "publishedText": "情報公開日：2026/10/08（56日前 公開）",
       "dedupedFrom": [
         "b-1267650039391"
       ]
@@ -1352,7 +1284,7 @@
         "freeholdMention": true,
         "priceText": "10,980万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/11/25（7日前 公開）",
+        "publishedText": "情報公開日：2026/11/25（8日前 公開）",
         "lat": 35.777692405598,
         "lon": 139.72550469649,
         "address": "東京都北区赤羽南1丁目15-3",
@@ -1378,7 +1310,7 @@
       "storeys": null,
       "structure": "SRC(鉄骨鉄筋コンクリート)",
       "publishedAt": "2026-11-25",
-      "publishedText": "情報公開日：2026/11/25（7日前 公開）"
+      "publishedText": "情報公開日：2026/11/25（8日前 公開）"
     },
     {
       "id": "b-1192950012894",
@@ -1391,7 +1323,7 @@
       "buildingAreaText": "75.02m² 3LDK",
       "exclusiveAreaText": "75.02m² 3LDK",
       "builtText": null,
-      "walkMinutes": 10,
+      "walkMinutes": 14,
       "address": "東京都豊島区上池袋1丁目32-20",
       "googleMapsUrl": "https://www.google.com/maps?q=35.735627091557%2C139.72344601047",
       "deal": "buy",
@@ -1411,7 +1343,7 @@
         "freeholdMention": true,
         "priceText": "10,999万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2025/12/25（342日前 公開）",
+        "publishedText": "情報公開日：2025/12/25（343日前 公開）",
         "lat": 35.735627091557,
         "lon": 139.72344601047,
         "address": "東京都豊島区上池袋1丁目32-20",
@@ -1437,7 +1369,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2025-12-25",
-      "publishedText": "情報公開日：2025/12/25（342日前 公開）",
+      "publishedText": "情報公開日：2025/12/25（343日前 公開）",
       "dedupedFrom": [
         "b-1267650035049"
       ]
@@ -1473,7 +1405,7 @@
         "freeholdMention": true,
         "priceText": "10,999万円",
         "landAreaText": null,
-        "publishedText": "情報公開日：2026/10/10（53日前 公開）",
+        "publishedText": "情報公開日：2026/10/10（54日前 公開）",
         "lat": 35.735316015319,
         "lon": 139.72343935689,
         "address": "東京都豊島区上池袋1丁目32-20",
@@ -1499,8 +1431,7 @@
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-10-10",
-      "publishedText": "情報公開日：2026/10/10（53日前 公開）",
-      "isNew": true
+      "publishedText": "情報公開日：2026/10/10（54日前 公開）"
     }
   ]
 }

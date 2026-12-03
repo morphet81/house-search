@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-02T14:24:05.843Z",
+  "scrapedAt": "2026-12-03T04:55:58.397Z",
   "source": "homes.co.jp",
   "type": "mansion_rent",
   "deal": "rent",
@@ -123,11 +123,9 @@
   "count": 16,
   "delta": {
     "addedCount": 0,
-    "removedCount": 1,
+    "removedCount": 0,
     "addedIds": [],
-    "removedIds": [
-      "28255fc40a67577ea6bb7b45ed4d7a72fc083c53"
-    ]
+    "removedIds": []
   },
   "dedupe": {
     "before": 25,
@@ -160,19 +158,19 @@
         "keptRichness": 27
       },
       {
-        "id": "f272529fc2463b5affd6ac7c5b7ec52d57fe7573",
-        "url": "https://www.homes.co.jp/chintai/room/f272529fc2463b5affd6ac7c5b7ec52d57fe7573/",
-        "keptId": "bad7ae10fdb632d62b7b71f83020168c7e44244c",
-        "reason": "same_property_less_detail",
-        "richness": 27,
-        "keptRichness": 27
-      },
-      {
         "id": "1e7ac42c55f724a97d6eb92498cb7928ddb5af15",
         "url": "https://www.homes.co.jp/chintai/room/1e7ac42c55f724a97d6eb92498cb7928ddb5af15/",
         "keptId": "d872bcb981b75f733234051054b797ebaca1a317",
         "reason": "same_property_less_detail",
         "richness": 20,
+        "keptRichness": 27
+      },
+      {
+        "id": "f272529fc2463b5affd6ac7c5b7ec52d57fe7573",
+        "url": "https://www.homes.co.jp/chintai/room/f272529fc2463b5affd6ac7c5b7ec52d57fe7573/",
+        "keptId": "bad7ae10fdb632d62b7b71f83020168c7e44244c",
+        "reason": "same_property_less_detail",
+        "richness": 27,
         "keptRichness": 27
       },
       {
@@ -828,7 +826,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/11/17",
+        "publishedText": "情報公開日\n\n2026/11/26",
         "lat": 35.734453289496,
         "lon": 139.76326239531,
         "address": "東京都北区田端１丁目28-1",
@@ -853,8 +851,8 @@
       "yearBuilt": 1997,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
-      "publishedAt": "2026-11-17",
-      "publishedText": "情報公開日\n\n2026/11/17",
+      "publishedAt": "2026-11-26",
+      "publishedText": "情報公開日\n\n2026/11/26",
       "dedupedFrom": [
         "96dab7c3e1f26207538fe5324bc9dd689ef52381"
       ]
