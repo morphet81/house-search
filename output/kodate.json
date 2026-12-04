@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T05:51:43.204Z",
+  "scrapedAt": "2026-12-04T23:38:59.791Z",
   "source": "homes.co.jp",
   "type": "kodate",
   "deal": "buy",
@@ -120,16 +120,18 @@
     "houseAgeYearsMax": 20,
     "houseAgeQueryStep": 20
   },
-  "count": 4,
+  "count": 5,
   "delta": {
-    "addedCount": 0,
+    "addedCount": 1,
     "removedCount": 0,
-    "addedIds": [],
+    "addedIds": [
+      "b-93540000134"
+    ],
     "removedIds": []
   },
   "dedupe": {
-    "before": 4,
-    "after": 4,
+    "before": 5,
+    "after": 5,
     "removedCount": 0,
     "clusters": 0,
     "removed": []
@@ -166,7 +168,7 @@
         "freeholdMention": true,
         "priceText": "8,830万円",
         "landAreaText": "57.93m²",
-        "publishedText": "情報公開日：2026/11/02（32日前 公開）",
+        "publishedText": "情報公開日：2026/11/02（33日前 公開）",
         "lat": 35.739823804284,
         "lon": 139.71169322989,
         "address": "東京都豊島区池袋本町1丁目",
@@ -192,7 +194,7 @@
       "storeys": 3,
       "structure": "木造/3階建",
       "publishedAt": "2026-11-02",
-      "publishedText": "情報公開日：2026/11/02（32日前 公開）"
+      "publishedText": "情報公開日：2026/11/02（33日前 公開）"
     },
     {
       "id": "b-1314560009565",
@@ -225,7 +227,7 @@
         "freeholdMention": true,
         "priceText": "9,980万円",
         "landAreaText": "72.09m²",
-        "publishedText": "情報公開日：2026/11/13（21日前 公開）",
+        "publishedText": "情報公開日：2026/11/13（22日前 公開）",
         "lat": 35.747395810838,
         "lon": 139.71476266413,
         "address": "東京都板橋区板橋1丁目",
@@ -251,7 +253,7 @@
       "storeys": 3,
       "structure": "木造/3階建",
       "publishedAt": "2026-11-13",
-      "publishedText": "情報公開日：2026/11/13（21日前 公開）"
+      "publishedText": "情報公開日：2026/11/13（22日前 公開）"
     },
     {
       "id": "b-1358110013551",
@@ -284,7 +286,7 @@
         "freeholdMention": true,
         "priceText": "9,980万円",
         "landAreaText": "72.09m²",
-        "publishedText": "情報公開日：2026/11/19（15日前 公開）",
+        "publishedText": "情報公開日：2026/11/19（16日前 公開）",
         "lat": 35.747483300926,
         "lon": 139.71476071633,
         "address": "東京都板橋区板橋1丁目",
@@ -310,7 +312,7 @@
       "storeys": 3,
       "structure": "木造/3階建",
       "publishedAt": "2026-11-19",
-      "publishedText": "情報公開日：2026/11/19（15日前 公開）"
+      "publishedText": "情報公開日：2026/11/19（16日前 公開）"
     },
     {
       "id": "b-1342150000369",
@@ -344,7 +346,7 @@
         "freeholdMention": true,
         "priceText": "10,800万円",
         "landAreaText": "93m²",
-        "publishedText": "情報公開日：2026/10/16（49日前 公開）",
+        "publishedText": "情報公開日：2026/10/16（50日前 公開）",
         "lat": 35.747857451937,
         "lon": 139.7468868584,
         "address": "東京都北区上中里2丁目",
@@ -370,7 +372,68 @@
       "storeys": 3,
       "structure": "軽量鉄骨造/3階建",
       "publishedAt": "2026-10-16",
-      "publishedText": "情報公開日：2026/10/16（49日前 公開）"
+      "publishedText": "情報公開日：2026/10/16（50日前 公開）"
+    },
+    {
+      "id": "b-93540000134",
+      "url": "https://www.homes.co.jp/kodate/b-93540000134/",
+      "title": "",
+      "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F9354%2Fsale%2F134%2F2%2F2%2Fyigk.jpg",
+      "priceText": "10,800万円",
+      "madori": "5LDK",
+      "landAreaText": "141.63m²",
+      "buildingAreaText": "124.79m²",
+      "exclusiveAreaText": null,
+      "builtText": null,
+      "walkMinutes": 10,
+      "address": "東京都北区岸町2丁目7-3",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.760144521625%2C139.73065774332",
+      "deal": "buy",
+      "matchedVia": [
+        "ku",
+        "station"
+      ],
+      "priceManYen": 10800,
+      "buildingAreaM2": 124.79,
+      "landAreaM2": 141.63,
+      "detail": {
+        "landRight": "所有権",
+        "leaseType": null,
+        "zoning": "第一種住居地域",
+        "cityPlan": "市街化区域",
+        "landUse": "宅地",
+        "rebuildForbidden": false,
+        "freeholdMention": true,
+        "priceText": "10,800万円",
+        "landAreaText": "141.63m²",
+        "publishedText": "情報公開日：2026/11/29（6日前 公開）",
+        "lat": 35.760144521625,
+        "lon": 139.73065774332,
+        "address": "東京都北区岸町2丁目7-3",
+        "postalCode": "114-0021",
+        "yearBuilt": 2011,
+        "builtText": "2011年9月（築16年）",
+        "structure": "軽量鉄骨造/2階建",
+        "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F9354%2Fsale%2F134%2F2%2F2%2Fyigk.jpg",
+        "shikikinText": null,
+        "reikinText": null,
+        "guaranteeText": null,
+        "shikibikiText": null,
+        "managementFeeText": "・修繕積立金",
+        "availableText": null
+      },
+      "lat": 35.760144521625,
+      "lon": 139.73065774332,
+      "locationAccuracy": "coordinates",
+      "ward": "北区",
+      "wardEn": "Kita-ku",
+      "yearBuilt": 2011,
+      "buildingAgeYears": 16,
+      "storeys": 2,
+      "structure": "軽量鉄骨造/2階建",
+      "publishedAt": "2026-11-29",
+      "publishedText": "情報公開日：2026/11/29（6日前 公開）",
+      "isNew": true
     }
   ]
 }
