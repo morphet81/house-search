@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T18:39:51.314Z",
+  "scrapedAt": "2026-12-04T05:55:15.421Z",
   "source": "homes.co.jp",
   "type": "tochi",
   "deal": "buy",
@@ -110,12 +110,9 @@
   },
   "count": 11,
   "delta": {
-    "addedCount": 2,
+    "addedCount": 0,
     "removedCount": 0,
-    "addedIds": [
-      "b-37263040000144",
-      "b-35012180000071"
-    ],
+    "addedIds": [],
     "removedIds": []
   },
   "dedupe": {
@@ -247,7 +244,7 @@
     {
       "id": "b-37260180000005",
       "url": "https://www.homes.co.jp/tochi/b-37260180000005/",
-      "title": "",
+      "title": "PR土地北区西が丘二丁目売地",
       "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3726018%2Fsale%2F5%2F2%2F1%2Fyl13.jpg",
       "priceText": "4,380万円",
       "madori": null,
@@ -255,7 +252,7 @@
       "buildingAreaText": null,
       "exclusiveAreaText": null,
       "builtText": null,
-      "walkMinutes": null,
+      "walkMinutes": 13,
       "address": "東京都北区西が丘2丁目",
       "googleMapsUrl": "https://www.google.com/maps?q=35.765948975089%2C139.71392809908",
       "deal": "buy",
@@ -360,8 +357,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-12-03",
-      "publishedText": "情報公開日：2026/12/03（1日前 公開）",
-      "isNew": true
+      "publishedText": "情報公開日：2026/12/03（1日前 公開）"
     },
     {
       "id": "b-1388540011562",
@@ -659,7 +655,7 @@
     {
       "id": "b-35012180000071",
       "url": "https://www.homes.co.jp/tochi/b-35012180000071/",
-      "title": "",
+      "title": "PR土地板橋区富士見町土地",
       "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F3501218%2Fsale%2F71%2F2%2F1%2Fhc2h.jpg",
       "priceText": "5,980万円",
       "madori": null,
@@ -667,7 +663,7 @@
       "buildingAreaText": null,
       "exclusiveAreaText": null,
       "builtText": null,
-      "walkMinutes": null,
+      "walkMinutes": 12,
       "address": "東京都板橋区富士見町",
       "googleMapsUrl": "https://www.google.com/maps?q=35.762244770389%2C139.69690053021",
       "deal": "buy",
@@ -712,8 +708,7 @@
       "storeys": null,
       "structure": null,
       "publishedAt": "2026-12-03",
-      "publishedText": "情報公開日：2026/12/03（1日前 公開）",
-      "isNew": true
+      "publishedText": "情報公開日：2026/12/03（1日前 公開）"
     },
     {
       "id": "b-85920000048",
