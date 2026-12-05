@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-04T23:38:59.791Z",
+  "scrapedAt": "2026-12-05T14:10:54.579Z",
   "source": "homes.co.jp",
   "type": "kodate",
   "deal": "buy",
@@ -122,11 +122,9 @@
   },
   "count": 5,
   "delta": {
-    "addedCount": 1,
+    "addedCount": 0,
     "removedCount": 0,
-    "addedIds": [
-      "b-93540000134"
-    ],
+    "addedIds": [],
     "removedIds": []
   },
   "dedupe": {
@@ -432,8 +430,7 @@
       "storeys": 2,
       "structure": "軽量鉄骨造/2階建",
       "publishedAt": "2026-11-29",
-      "publishedText": "情報公開日：2026/11/29（6日前 公開）",
-      "isNew": true
+      "publishedText": "情報公開日：2026/11/29（6日前 公開）"
     }
   ]
 }
