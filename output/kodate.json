@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T22:55:57.959Z",
+  "scrapedAt": "2026-12-06T14:19:13.840Z",
   "source": "homes.co.jp",
   "type": "kodate",
   "deal": "buy",
@@ -120,34 +120,48 @@
     "houseAgeYearsMax": 20,
     "houseAgeQueryStep": 20
   },
-  "count": 5,
+  "count": 4,
   "delta": {
-    "addedCount": 0,
-    "removedCount": 0,
-    "addedIds": [],
-    "removedIds": []
+    "addedCount": 1,
+    "removedCount": 2,
+    "addedIds": [
+      "b-1571110000854"
+    ],
+    "removedIds": [
+      "b-1267650039987",
+      "b-1314560009565"
+    ]
   },
   "dedupe": {
     "before": 5,
-    "after": 5,
-    "removedCount": 0,
-    "clusters": 0,
-    "removed": []
+    "after": 4,
+    "removedCount": 1,
+    "clusters": 1,
+    "removed": [
+      {
+        "id": "b-1388540011829",
+        "url": "https://www.homes.co.jp/kodate/b-1388540011829/",
+        "keptId": "b-1358110013551",
+        "reason": "same_property_less_detail",
+        "richness": 28,
+        "keptRichness": 28
+      }
+    ]
   },
   "listings": [
     {
-      "id": "b-1267650039987",
-      "url": "https://www.homes.co.jp/kodate/b-1267650039987/",
+      "id": "b-1571110000854",
+      "url": "https://www.homes.co.jp/kodate/b-1571110000854/",
       "title": "",
-      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F39987%2F2%2F1%2Fvuw8.jpg",
+      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157111%2Fsale%2F854%2F4%2F22%2F1wap.jpg",
       "priceText": "8,830万円",
       "madori": "4LDK",
       "landAreaText": "57.93m²",
       "buildingAreaText": "101.16m²",
       "exclusiveAreaText": null,
       "builtText": null,
-      "walkMinutes": null,
-      "address": "東京都豊島区池袋本町1丁目",
+      "walkMinutes": 10,
+      "address": "東京都豊島区池袋本町1丁目21",
       "googleMapsUrl": "https://www.google.com/maps?q=35.739823804284%2C139.71169322989",
       "deal": "buy",
       "matchedVia": [
@@ -166,15 +180,15 @@
         "freeholdMention": true,
         "priceText": "8,830万円",
         "landAreaText": "57.93m²",
-        "publishedText": "情報公開日：2026/11/02（34日前 公開）",
+        "publishedText": "情報公開日：2026/12/02（4日前 公開）",
         "lat": 35.739823804284,
         "lon": 139.71169322989,
-        "address": "東京都豊島区池袋本町1丁目",
+        "address": "東京都豊島区池袋本町1丁目21",
         "postalCode": "170-0011",
         "yearBuilt": 2008,
         "builtText": "2008年7月（築19年）",
         "structure": "木造/3階建",
-        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F126765%2Fsale%2F39987%2F2%2F1%2Fvuw8.jpg",
+        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F157111%2Fsale%2F854%2F4%2F22%2F1wap.jpg",
         "shikikinText": null,
         "reikinText": null,
         "guaranteeText": null,
@@ -191,67 +205,9 @@
       "buildingAgeYears": 19,
       "storeys": 3,
       "structure": "木造/3階建",
-      "publishedAt": "2026-11-02",
-      "publishedText": "情報公開日：2026/11/02（34日前 公開）"
-    },
-    {
-      "id": "b-1314560009565",
-      "url": "https://www.homes.co.jp/kodate/b-1314560009565/",
-      "title": "中古一戸建て板橋区板橋1丁目・一戸建PR",
-      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2F6a0879e4%2F36_1752761_1_132000_132000.jpg%3Ft%3D20261113120015",
-      "priceText": "9,980万円",
-      "madori": null,
-      "landAreaText": "72.09m²3SLDK",
-      "buildingAreaText": null,
-      "exclusiveAreaText": null,
-      "builtText": null,
-      "walkMinutes": 6,
-      "address": "東京都板橋区板橋1丁目",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.747395810838%2C139.71476266413",
-      "deal": "buy",
-      "matchedVia": [
-        "station"
-      ],
-      "priceManYen": 9980,
-      "buildingAreaM2": null,
-      "landAreaM2": 72.09,
-      "detail": {
-        "landRight": "所有権",
-        "leaseType": null,
-        "zoning": "第二種住居地域",
-        "cityPlan": "市街化区域",
-        "landUse": "宅地",
-        "rebuildForbidden": false,
-        "freeholdMention": true,
-        "priceText": "9,980万円",
-        "landAreaText": "72.09m²",
-        "publishedText": "情報公開日：2026/11/13（23日前 公開）",
-        "lat": 35.747395810838,
-        "lon": 139.71476266413,
-        "address": "東京都板橋区板橋1丁目",
-        "postalCode": "173-0004",
-        "yearBuilt": 2010,
-        "builtText": "2010年9月（築17年）",
-        "structure": "木造/3階建",
-        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Fsale%2F6a0879e4%2F36_1752761_1_132000_132000.jpg%3Ft%3D20261113120015",
-        "shikikinText": null,
-        "reikinText": null,
-        "guaranteeText": null,
-        "shikibikiText": null,
-        "managementFeeText": null,
-        "availableText": null
-      },
-      "lat": 35.747395810838,
-      "lon": 139.71476266413,
-      "locationAccuracy": "coordinates",
-      "ward": "板橋区",
-      "wardEn": "Itabashi-ku",
-      "yearBuilt": 2010,
-      "buildingAgeYears": 17,
-      "storeys": 3,
-      "structure": "木造/3階建",
-      "publishedAt": "2026-11-13",
-      "publishedText": "情報公開日：2026/11/13（23日前 公開）"
+      "publishedAt": "2026-12-02",
+      "publishedText": "情報公開日：2026/12/02（4日前 公開）",
+      "isNew": true
     },
     {
       "id": "b-1358110013551",
@@ -310,7 +266,10 @@
       "storeys": 3,
       "structure": "木造/3階建",
       "publishedAt": "2026-11-19",
-      "publishedText": "情報公開日：2026/11/19（17日前 公開）"
+      "publishedText": "情報公開日：2026/11/19（17日前 公開）",
+      "dedupedFrom": [
+        "b-1388540011829"
+      ]
     },
     {
       "id": "b-1342150000369",

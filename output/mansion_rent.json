@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T23:03:00.823Z",
+  "scrapedAt": "2026-12-06T14:26:12.259Z",
   "source": "homes.co.jp",
   "type": "mansion_rent",
   "deal": "rent",
@@ -128,10 +128,10 @@
     "removedIds": []
   },
   "dedupe": {
-    "before": 22,
+    "before": 23,
     "after": 15,
-    "removedCount": 7,
-    "clusters": 6,
+    "removedCount": 8,
+    "clusters": 7,
     "removed": [
       {
         "id": "96dab7c3e1f26207538fe5324bc9dd689ef52381",
@@ -156,6 +156,14 @@
         "reason": "same_property_less_detail",
         "richness": 26,
         "keptRichness": 27
+      },
+      {
+        "id": "fd9080b727e283d4f51b3562d09e2b1db0a0c2a9",
+        "url": "https://www.homes.co.jp/chintai/room/fd9080b727e283d4f51b3562d09e2b1db0a0c2a9/",
+        "keptId": "005a4ce57c41d142bd763efa49b724be130f5b44",
+        "reason": "same_property_less_detail",
+        "richness": 24,
+        "keptRichness": 25
       },
       {
         "id": "1e7ac42c55f724a97d6eb92498cb7928ddb5af15",
@@ -267,7 +275,7 @@
       "id": "db14b88cbb3d5631ac37cf7237569ac61bc9fe53",
       "url": "https://www.homes.co.jp/chintai/room/db14b88cbb3d5631ac37cf7237569ac61bc9fe53/",
       "title": "矢根邸",
-      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Frent%2F92783a95%2F56701_503008_2_132000_132000.jpg%3Ft%3D20261204160306",
+      "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Frent%2Ff664b92a%2F56701_370214_2_132000_132000.jpg%3Ft%3D20260912180959",
       "priceText": "26万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -305,7 +313,7 @@
         "freeholdMention": false,
         "priceText": null,
         "landAreaText": null,
-        "publishedText": "情報公開日\n\n2026/04/11",
+        "publishedText": "情報公開日\n\n2026/04/08",
         "lat": 35.61839465056,
         "lon": 139.72026987264,
         "address": "東京都品川区大崎4丁目12-14",
@@ -313,7 +321,7 @@
         "yearBuilt": 1993,
         "builtText": "1993年6月",
         "structure": "ALC造",
-        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Frent%2F92783a95%2F56701_503008_2_132000_132000.jpg%3Ft%3D20261204160306",
+        "imageUrl": "https://image1.homes.jp/smallimg/image.php?file=https%3A%2F%2Fcdn-lambda-img.cloud.ielove.jp%2Fimage%2Frent%2Ff664b92a%2F56701_370214_2_132000_132000.jpg%3Ft%3D20260912180959",
         "shikikinText": "1ヶ月",
         "reikinText": "無",
         "guaranteeText": "-",
@@ -330,8 +338,8 @@
       "yearBuilt": 1993,
       "storeys": null,
       "structure": "ALC造",
-      "publishedAt": "2026-04-11",
-      "publishedText": "情報公開日\n\n2026/04/11"
+      "publishedAt": "2026-04-08",
+      "publishedText": "情報公開日\n\n2026/04/08"
     },
     {
       "id": "d872bcb981b75f733234051054b797ebaca1a317",
@@ -410,7 +418,7 @@
       "id": "005a4ce57c41d142bd763efa49b724be130f5b44",
       "url": "https://www.homes.co.jp/chintai/room/005a4ce57c41d142bd763efa49b724be130f5b44/",
       "title": "東急東横線 祐天寺駅 徒歩15分の賃貸マンション",
-      "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2F316d68d4-0dc6-45fc-abbe-596ee679695d_property_picture_2347_large.jpg",
+      "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F155222%2Frent%2F9444%2F2%2F1%2Fk9aa.jpg",
       "priceText": "27.9万円",
       "madori": "3LDK",
       "landAreaText": null,
@@ -449,14 +457,14 @@
         "priceText": null,
         "landAreaText": null,
         "publishedText": "情報公開日\n\n2026/12/05",
-        "lat": 35.632648892207,
-        "lon": 139.69989936564,
+        "lat": 35.632638615867,
+        "lon": 139.69990992071,
         "address": "東京都目黒区目黒４丁目",
         "postalCode": "1530063",
         "yearBuilt": 1998,
         "builtText": "1998年9月",
         "structure": "RC(鉄筋コンクリート)",
-        "imageUrl": "https://image2.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimage.homes.renters.jp%2F316d68d4-0dc6-45fc-abbe-596ee679695d_property_picture_2347_large.jpg",
+        "imageUrl": "https://image.homes.jp/smallimg/image.php?file=http%3A%2F%2Fimg.homes.jp%2F155222%2Frent%2F9444%2F2%2F1%2Fk9aa.jpg",
         "shikikinText": "1ヶ月",
         "reikinText": "1.5ヶ月",
         "guaranteeText": "-",
@@ -464,17 +472,20 @@
         "managementFeeText": "10,000円",
         "availableText": "相談"
       },
-      "lat": 35.632648892207,
-      "lon": 139.69989936564,
+      "lat": 35.632638615867,
+      "lon": 139.69990992071,
       "locationAccuracy": "coordinates",
-      "googleMapsUrl": "https://www.google.com/maps?q=35.632648892207%2C139.69989936564",
+      "googleMapsUrl": "https://www.google.com/maps?q=35.632638615867%2C139.69990992071",
       "ward": "目黒区",
       "wardEn": "Meguro-ku",
       "yearBuilt": 1998,
       "storeys": null,
       "structure": "RC(鉄筋コンクリート)",
       "publishedAt": "2026-12-05",
-      "publishedText": "情報公開日\n\n2026/12/05"
+      "publishedText": "情報公開日\n\n2026/12/05",
+      "dedupedFrom": [
+        "fd9080b727e283d4f51b3562d09e2b1db0a0c2a9"
+      ]
     },
     {
       "id": "5426cc222b3fd103a02d6e29328c798c0b8bf955",
